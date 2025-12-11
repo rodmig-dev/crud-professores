@@ -1,0 +1,88 @@
+/* styles/Header.css */
+
+/* Define a altura e o fundo do cabeçalho. Usa cores da paleta sugerida. */
+.header {
+  background-color: var(--dark-text); /* Fundo escuro para contraste */
+  color: white;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between; /* Alinha o título à esquerda e a navegação à direita */
+  align-items: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  /* Posicionamento Fixo (Opcional, mas recomendado para cabeçalhos) */
+  position: sticky;
+  top: 0;
+  z-index: 1000; /* Garante que fique acima de outros elementos */
+}
+
+/* Título */
+.header-title {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+/* Navegação */
+.header-nav {
+  display: flex;
+  gap: 15px; /* Espaço entre os links */
+}
+
+/* Estilo base para todos os links de navegação */
+.header-nav a {
+  padding: 10px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.2s, color 0.2s;
+  font-size: 0.95rem;
+  border: 1px solid transparent;
+}
+
+/* Botão de "Lista" (Link primário) */
+.btn-nav {
+  background-color: transparent;
+  color: white;
+  border-color: white; /* Borda branca para destaque */
+}
+
+.btn-nav:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Botão de "Novo Professor" (Link de ação principal) */
+.header-nav .btn-add {
+  background-color: transparent;
+  color: white;
+  
+}
+
+.btn-add:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Responsividade para telas menores */
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column; /* Empilha título e navegação */
+    padding: 15px 20px;
+    gap: 10px;
+  }
+
+  .header-title {
+    font-size: 1.5rem;
+    text-align: center;
+  }
+
+  .header-nav {
+    width: 100%;
+    justify-content: space-around; /* Distribui os botões horizontalmente */
+  }
+
+  .header-nav a {
+    flex-grow: 1; /* Faz os botões ocuparem espaço similar */
+    text-align: center;
+    padding: 8px 10px;
+  }
+}

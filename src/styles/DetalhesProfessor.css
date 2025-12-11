@@ -1,0 +1,80 @@
+/* src/styles/DetalhesProfessor.css */
+
+.details-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.details-container h2 {
+    color: #007bff;
+    border-bottom: 2px solid #e9ecef;
+    padding-bottom: 15px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.info-grid {
+    display: grid;
+    /* Duas colunas com espaçamento razoável */
+    grid-template-columns: 1fr 1fr; 
+    gap: 20px 40px;
+    margin-bottom: 30px;
+}
+
+.info-grid p {
+    font-size: 16px;
+    line-height: 1.5;
+    padding: 10px 0;
+    border-bottom: 1px dotted #dee2e6;
+}
+
+.info-grid p:last-child,
+.info-grid p:nth-last-child(2) {
+    /* Remove a borda pontilhada das últimas linhas para limpeza */
+    border-bottom: none; 
+}
+
+.info-grid strong {
+    color: #343a40;
+    display: inline-block;
+    min-width: 100px; /* Garante que o rótulo seja alinhado */
+}
+
+/* Estilo para o grupo de botões */
+.btn-group {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.btn-group button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-group button:first-child { /* Botão "Editar" */
+    background-color: #28a745;
+    color: white;
+}
+
+.btn-group button:first-child:hover {
+    background-color: #218838;
+}
+
+.btn-group button:last-child { /* Botão "Voltar" */
+    background-color: #6c757d;
+    color: white;
+}
+
+.btn-group button:last-child:hover {
+    background-color: #5a6268;
+}
